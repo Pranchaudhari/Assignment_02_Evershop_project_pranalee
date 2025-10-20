@@ -1,320 +1,271 @@
-🚀 Playwright Automation Framework
+Eversop Product CRUD Automation
+Author : Gajanan Vilas Bhange
+📋 Project Overview
+This project automates Complete CRUD (Create, Read, Update, Delete) operations for the Product Management module in the Eversop application using Playwright with TypeScript and Page Object Model (POM) framework.
 
-Author: Gajanan Vilas Bhange
+🎯 Objective
+Automate end-to-end product management workflow including:
 
-https://img.shields.io/badge/Playwright-1.54.2-2EA44F?style=for-the-badge&logo=playwright
-https://img.shields.io/badge/TypeScript-5.9.2-3178C6?style=for-the-badge&logo=typescript
-https://img.shields.io/badge/Cucumber-BDD-23D96C?style=for-the-badge&logo=cucumber
-https://img.shields.io/badge/Allure-Reports-FF4A36?style=for-the-badge&logo=allure
+Product Creation
 
-A comprehensive TypeScript-based automation framework using Playwright for robust end-to-end testing with BDD support, database integration, and beautiful reporting.
+Product Name Update
 
-✨ Features
+Product Images Update
 
-🎭 Cross-Browser Testing - Chromium, Firefox, WebKit support
-📝 BDD with Cucumber - Behavior-Driven Development approach
-🗄️ Database Integration - PostgreSQL testing capabilities
-📊 Data-Driven Testing - Excel, CSV data handling
-📱 Multi-Environment - Dev, QA, Prod environment support
-🎨 Allure Reporting - Detailed and interactive test reports
-📸 Visual Testing - Screenshot and video capture
-🏗️ Page Object Model - Maintainable test architecture
+Database Verification
+
+🛠️ Technology Stack
+Automation Tool: Playwright
+
+Language: TypeScript
+
+Framework: Page Object Model (POM)
+
+Testing Framework: Playwright Test
+
+Reporting: Allure Reports
+
+Database: PostgreSQL with pg client
 
 📁 Project Structure
-
 text
-
-
-
-
-
-playwright_training/
-├── 📂 pages/                          # Page Object Model
-│   ├── basePage.ts                    # Base page class
-│   ├── flightBookingPage.ts           # Flight booking interactions
-│   ├── makemytrip.page.ts             # MakeMyTrip page
-│   └── signupPage.ts                  # Signup flows
-├── 📂 tests/
-│   ├── 📂 data/                       # Test data
-│   │   └── testData.ts                # Centralized test data
-│   ├── 📂 Evershop/                   # E-commerce tests
-│   ├── 📂 Evershop_DDF/               # Data-driven tests
-│   ├── 📂 features/                   # BDD feature files
-│   └── 📂 steps/                      # Step definitions
-├── 📂 typescript-basics/              # TS learning examples
-├── playwright.config.ts               # Playwright configuration
-├── package.json                       # Dependencies & scripts
-└── tsconfig.json                      # TypeScript config
-
-
-
-🚀 Quick Start
-
+Eversop-Automation/
+│
+├── tests/
+│   ├── productCRUD.spec.ts          # Main CRUD test suite
+│   
+│   └── locators/
+│       └── subscription.locator.ts   # Application locators
+│
+├── pages/                           # Page Object Model
+│   ├── basePage.ts                  # Base page class
+│   ├── loginPage.ts                 # Login page actions
+│   ├── dashboardPage.ts             # Dashboard navigation
+│   ├── productPage.ts               # Product management
+│   └── productEditPage.ts           # Product editing
+│
+├── utils/
+│   ├── dbConnection.ts              # Database utilities
+│   ├── testData.ts                  # Test data management
+│   ├── env.ts                       # Environment configuration
+│   └── test-tags.ts                 # Test categorization tags
+│
+├── playwright.config.ts             # Playwright configuration
+├── .env                             # Environment variables
+└── package.json                     # Dependencies and scripts
+🚀 Installation & Setup
 Prerequisites
+Node.js (v16 or higher)
 
-Node.js 16+
-npm or yarn
-Java 8+ (for Allure reports)
+PostgreSQL database
 
-Installation
+Eversop application running
 
-Clone and setup
-
+1. Clone and Install Dependencies
 bash
+# Clone the repository
+git clone <repository-url>
+cd Eversop-Automation
 
-
-
-
-
-git clone <repository-url>cd playwright_trainingnpm installnpx playwright install
-
-
-
-Environment setup
-
+# Install dependencies
+npm install
+2. Install Playwright Browsers
 bash
-
-
-
-
-
-cp .env.example .env# Configure your environment variables
-
-
-
-Run tests
-
-bash
-
-
-
-
-
-# Run all testsnpm test# Run smoke testsnpm run test:smoke
-# Run with UInpm run test:smoke:headed
-
-
-
-🧪 Test Execution
-
-Run Specific Test Types
-
-bash
-
-
-
-
-
-# BDD Tests with Cucumbernpm run test:bdd
-# Regression testsnpm run test:regression
-# Debug modenpm run test:smoke:debug
-# Specific tag (@p1)npm run test:p1
-
-
-
-Database Tests
-
-bash
-
-
-
-
-
-# Run database integration testsnpm run test:regression
-
-
-
-Visual Tests
-
-bash
-
-
-
-
-
-# Run tests with visual validationnpm run test:smoke:headed
-
-
-
-📊 Reporting
-
-Allure Reports
-
-bash
-
-
-
-
-
-# Generate and view Allure reportnpm run test:allure report# ornpm run allure:open
-
-
-
-Playwright Reports
-
-bash
-
-
-
-
-
-# View HTML reportnpm run test:report
-
-
-
-Clean Reports
-
-bash
-
-
-
-
-
-# Remove previous test artifactsnpm run test:report:clean
-
-
-
-🔧 Configuration
-
-Environment Variables
-
-Create .env file:
+npx playwright install
+3. Environment Configuration
+Create .env file in root directory:
 
 env
+# Application URLs
+BASE_URL=http://localhost:3000
+ADMIN_URL=http://localhost:3000/admin
 
-
-
-
-
-# Database
+# Database Configuration (PostgreSQL)
 DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=testdb
-DB_USER=username
-DB_PASSWORD=password
+DB_PORT=****
+DB_USER=postgres
+DB_PASSWORD=***PW***
+DB_NAME=**your_database**
+DB_SSLMODE=disable
 
-# Applications
-BASE_URL=https://example.com
-EVERSHOP_URL=https://evershop.example.com
+# File Upload Path
+FILE_UPLOAD_PATH=./tests/resources/images/sample_image1.png
+4. Allure Setup
+bash
+# Install Allure command line
+npm install -g allure-commandline
 
-# Test Settings
-HEADLESS=true
-TIMEOUT=30000
-SLOW_MO=100
+# Or use npx (recommended)
+npx allure-commandline --version
+🧪 Test Execution
+Running Tests
+1. Run Complete CRUD Suite
+bash
+# Run all CRUD tests
+npm run test:crud
 
+# Run with UI mode (watch tests execute)
+npm run test:crud-headed
 
+# Run with Allure reporting
+npm run test:crud-allure
+2. Run by Tags
+bash
+# Run only CRUD tests
+npx playwright test --grep "@crud"
 
-Playwright Config
+# Run specific test cases
+npx playwright test -g "TC01 - Create Product"
+3. Run with Different Browsers
+bash
+# Run on specific browser
+npx playwright test tests/productCRUD.spec.ts --project=chromium
+npx playwright test tests/productCRUD.spec.ts --project=firefox
+npx playwright test tests/productCRUD.spec.ts --project=webkit
+4. Debug Mode
+bash
+# Run with debug mode
+npx playwright test tests/productCRUD.spec.ts --debug
 
-Key settings in playwright.config.ts:
+# Run with trace
+npx playwright test tests/productCRUD.spec.ts --trace=on
+Test Cases
+TC ID	Test Case	Description	Tags
+TC01	Create Product	Create new product with all required fields	@crud, @p1
+TC02	Update Product Name	Modify product name after creation	@crud, @p1
+TC03	Update Product Images	Upload/replace product images	@crud, @p1
+TC04	Database Verification	Verify product details in database	@crud, @p1
+📊 Reporting
+Allure Reports Generation
+bash
+# Generate and open Allure report
+npm run test:allure-report
+
+# Complete test execution with report generation
+npm run test:crud-full
+Allure Report Includes
+✅ Test execution history
+
+📸 Screenshots on failure
+
+🔍 Step-by-step execution details
+
+📈 Trends and analytics
+
+🗂️ Environment information
+
+📋 Test categorization
+
+🔧 Configuration
+Playwright Configuration (playwright.config.ts)
+Key configurations:
+
+Sequential test execution
+
+Allure reporter integration
+
+Screenshot on failure
+
+Trace collection
 
 Multiple browser support
-Timeout configurations
-Screenshot & video on failure
-Allure & HTML reporters
 
-🛠️ Development
+Test Data Management (utils/testData.ts)
+Dynamic product name generation
 
-Code Quality
+Admin credentials
 
+Product categories and attributes
+
+Test data utilities
+
+Database Configuration (utils/dbConnection.ts)
+PostgreSQL connection setup
+
+Parameterized queries
+
+Schema discovery utilities
+
+Connection pooling
+
+🏗️ Framework Features
+Page Object Model (POM)
+BasePage: Common utilities and locators
+
+LoginPage: Authentication flows
+
+DashboardPage: Navigation methods
+
+ProductPage: Product creation and listing
+
+ProductEditPage: Product modification
+
+Key Utilities
+Dynamic Test Data: Unique product names for each run
+
+Environment Management: Centralized configuration
+
+Database Integration: End-to-end data verification
+
+Tagging System: Test categorization and filtering
+
+🐛 Troubleshooting
+Common Issues
+1. Database Connection Issues
 bash
+# Verify database connection
+npm run test:discover-schema
+2. Element Not Found
+Check application URL in .env
 
+Verify locators in subscription.locator.ts
 
+Run in headed mode to see execution
 
-
-
-# Lint TypeScript filesnpm run code:lint
-
-
-
-Project Maintenance
-
+3. Allure Report Not Generating
 bash
+# Clean and regenerate reports
+npx allure generate ./allure-results --clean -o ./allure-report
+Debug Commands
+bash
+# Run with detailed logs
+DEBUG=pw:api npx playwright test tests/productCRUD.spec.ts
 
+# Run with slow motion
+npx playwright test tests/productCRUD.spec.ts --slow-mo=1000
 
+# Run with video recording
+npx playwright test tests/productCRUD.spec.ts --video=on
+📝 Scripts Reference
+Package.json Scripts
+json
+{
+  "test:crud": "Run complete CRUD test suite",
+  "test:crud-headed": "Run CRUD tests with browser UI",
+  "test:crud-allure": "Run CRUD tests with Allure reporting",
+  "test:crud-tagged": "Run tests with @crud tag",
+  "test:allure-report": "Generate and open Allure report",
+  "test:crud-full": "Complete test execution with report generation",
+  "test:discover-schema": "Discover database schema"
+}
+🤝 Best Practices
+Test Development
+Use Page Object Model for maintainability
 
+Implement proper error handling
 
+Use dynamic test data to avoid conflicts
 
-# Clean installationnpm run clean:install
-# Remove test artifactsnpm run clean
+Add meaningful assertions and validations
 
+Include database verification for data integrity
 
+Execution
+Run tests sequentially for CRUD operations
 
-🧩 Test Types
+Use Allure reports for detailed analysis
 
-1. UI Tests
+Implement proper cleanup after tests
 
-E-commerce flows - Product management, coupons
-Travel booking - Flight search and booking
-User management - Registration, login, subscriptions
-
-2. API Tests
-
-REST API validation
-Database integrity checks
-
-3. Database Tests
-
-PostgreSQL data validation
-UI-to-database consistency
-
-4. File Tests
-
-Excel data processing
-CSV file handling
-File upload scenarios
-
-📋 Best Practices
-
-Page Object Model - All UI interactions encapsulated
-Data Separation - Test data stored separately from logic
-Reusable Utilities - Common functions in helper classes
-Tagging System - Organized test execution
-Error Handling - Comprehensive error management
-
-🤝 Contributing
-
-Follow existing code structure
-Write tests for new features
-Update documentation
-Ensure all tests pass
-Use conventional commit messages
-
-📝 Scripts Overview
-
-
-
-Command
-
-Description
-
-npm test
-
-Run all tests
-
-npm run test:bdd
-
-Run BDD tests with Cucumber
-
-npm run test:smoke
-
-Run smoke tests
-
-npm run test:regression
-
-Run regression tests
-
-npm run test:report
-
-View HTML report
-
-npm run allure:open
-
-Open Allure report
-
-npm run code:lint
-
-Lint TypeScript files
-
-Author: Gajanan Vilas Bhange
+Use tags for test organization
 

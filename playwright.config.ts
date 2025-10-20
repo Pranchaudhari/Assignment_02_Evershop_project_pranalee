@@ -14,25 +14,25 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   /* Run tests in files in parallel */
-  fullyParallel: true,
+  fullyParallel: false, // Changed to false to ensure serial execution by default
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
-  retries: process.env.CI ? 2 : 0,
+  retries: process.env.CI ? 1 : 0,
   /* Opt out of parallel tests on CI. */
-  workers: process.env.CI ? 1 : undefined,
+  workers: 1, // Changed to 1 to ensure serial execution across all tests
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
     ['line'],                       // console-friendly output
     ['allure-playwright'],          // Allure results
-    ['html']                        // Playwright’s default HTML report
+    ['html']                        // Playwright's default HTML report
   ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: { 
     video: 'on', // 'retain-on-failure' Records videos of test runs, retained only on failure
     screenshot: 'only-on-failure',
     /* Base URL to use in actions like `await page.goto('/')`. */
-   // baseURL: 'http://localhost:3000',
+    // baseURL: 'http://localhost:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
@@ -40,46 +40,25 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
-   {
+    {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'], headless: false },
     },
-
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
-/*
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
-    }, */
-
-    /* Test against mobile viewports. */
-    // {
-    // name: 'Mobile Chrome',
-   //  use: { ...devices['Pixel 5'] },
-   // },
-    // {
-    //   name: 'Mobile Safari',
-    //   use: { ...devices['iPhone 12'] },
-    // },
-
-    /* Test against branded browsers. */
-    // {
-    //   name: 'Microsoft Edge',
-    //   use: { ...devices['Desktop Edge'], channel: 'msedge' },
-    // },
-    // {
-    //   name: 'Google Chrome',
-    //   use: { ...devices['Desktop Chrome'], channel: 'chrome' },
-    // },
   ],
 
   /* Run your local dev server before starting the tests */
   webServer: {
-  command: 'npx http-server . -p 4000',
-  port: 4000,
-  reuseExistingServer: true
-   },
+    command: 'npx http-server . -p 3000',
+    url: 'http://localhost:3000', // Added url for better health check
+    reuseExistingServer: true,
+    timeout: 120 * 1000, // Increased timeout to 2 minutes
+  },
+
+  /* Global timeout for each test */
+  timeout: 30000,
+
+  /* Expect timeout */
+  expect: {
+    timeout: 5000,
+  },
 });

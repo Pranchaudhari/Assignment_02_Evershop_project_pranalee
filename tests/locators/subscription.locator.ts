@@ -92,9 +92,11 @@ export const applocators = {
     name: email,
     exact: true,
   }),
+dashboard: { role: "link", name: "Dashboard" } as RoleLocator,
 
+  // Product management
   product: {
-    newProductLink: { role: "link", name: "New Product" } as RoleLocator,
+    newProductLink: { role: "link", name: "New Product" , exact: true} as RoleLocator,
     productsLink: {
       role: "link",
       name: "Products",
@@ -141,6 +143,8 @@ export const applocators = {
       page.locator('select[name="attributes[0][value]"]'),
     selectSize: (page: Page) =>
       page.locator('select[name="attributes[1][value]"]'),
+    searchInput: (page: Page) =>
+      page.getByRole('heading', { name: 'Status Product type' }).getByPlaceholder('Search'),
   },
 };
 
