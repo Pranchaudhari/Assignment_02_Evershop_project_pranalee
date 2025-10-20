@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Eversop Product CRUD Automation
 Author : Gajanan Vilas Bhange
 📋 Project Overview
@@ -269,3 +270,7 @@ Implement proper cleanup after tests
 
 Use tags for test organization
 
+=======
+# Assignment_02_Evershop_project
+Assignment: Full CRUD Automation Use Case in POM Framework (Playwright + TypeScript + Allure)
+>>>>>>> 5869033e7d7f22a3b212e13f1c5fa8a674f63b9e
