@@ -1,16 +1,16 @@
 Database query error: error: column pd.product_id does not exist
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
     at processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at DBConnection.execute (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
-    at TimeoutManager.withRunnable (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
-    at TestInfoImpl._runWithTimeout (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
-    at WorkerMain._runTest (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
-    at WorkerMain.runTestGroup (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
-    at process.<anonymous> (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
+    at DBConnection.execute (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
+    at TimeoutManager.withRunnable (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
+    at WorkerMain._runTest (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
+    at WorkerMain.runTestGroup (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
+    at process.<anonymous> (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
   length: 171,
   severity: 'ERROR',
   code: '42703',
@@ -37,18 +37,18 @@ Query:
       
 Params: [ 'UpdatedProduct1760948193133287' ]
 Database query error: error: column "price" does not exist
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
     at processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at DBConnection.execute (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
-    at TimeoutManager.withRunnable (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
-    at TestInfoImpl._runWithTimeout (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
-    at WorkerMain._runTest (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
-    at WorkerMain.runTestGroup (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
-    at process.<anonymous> (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
+    at DBConnection.execute (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
+    at TimeoutManager.withRunnable (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
+    at WorkerMain._runTest (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
+    at WorkerMain.runTestGroup (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
+    at process.<anonymous> (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
   length: 105,
   severity: 'ERROR',
   code: '42703',
@@ -72,18 +72,18 @@ Query:
       
 Params: [ 'UpdatedProduct1760948193133287' ]
 Database query error: error: relation "public.products" does not exist
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
     at processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at DBConnection.execute (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
-    at TimeoutManager.withRunnable (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
-    at TestInfoImpl._runWithTimeout (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
-    at WorkerMain._runTest (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
-    at WorkerMain.runTestGroup (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
-    at process.<anonymous> (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
+    at DBConnection.execute (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
+    at TimeoutManager.withRunnable (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
+    at WorkerMain._runTest (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
+    at WorkerMain.runTestGroup (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
+    at process.<anonymous> (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
   length: 114,
   severity: 'ERROR',
   code: '42P01',
@@ -107,18 +107,18 @@ Query:
       
 Params: [ 'UpdatedProduct1760948193133287' ]
 Database query error: error: column "cost" does not exist
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\pg\lib\client.js:545:17
     at processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at DBConnection.execute (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
-    at TimeoutManager.withRunnable (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
-    at TestInfoImpl._runWithTimeout (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
-    at C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
-    at WorkerMain._runTest (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
-    at WorkerMain.runTestGroup (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
-    at process.<anonymous> (C:\Users\GajananVilasBhange\Gajanan-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
+    at DBConnection.execute (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\utils\dbConnection.ts:27:22)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\tests\productCRUD.spec.ts:152:18
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:304:9
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:289:11
+    at TimeoutManager.withRunnable (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\testInfo.js:287:7)
+    at C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:302:7
+    at WorkerMain._runTest (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:277:5)
+    at WorkerMain.runTestGroup (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\worker\workerMain.js:193:11)
+    at process.<anonymous> (C:\Users\PranaleeChaudhari\PranaleeChaudhari-Eversop-Assignment-02\node_modules\playwright\lib\common\process.js:65:22) {
   length: 104,
   severity: 'ERROR',
   code: '42703',

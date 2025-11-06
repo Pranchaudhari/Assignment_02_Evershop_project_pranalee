@@ -1,6 +1,6 @@
 <<<<<<< HEAD
 Eversop Product CRUD Automation
-Author : Gajanan Vilas Bhange
+Author :  Pranalee Dileep Chaudhari
 📋 Project Overview
 This project automates Complete CRUD (Create, Read, Update, Delete) operations for the Product Management module in the Eversop application using Playwright with TypeScript and Page Object Model (POM) framework.
 
